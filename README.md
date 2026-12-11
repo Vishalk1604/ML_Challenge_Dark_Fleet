@@ -8,7 +8,7 @@ Predict one of 18 behaviours (cargo transit, trawling, fuel transfer, going dark
 python versions/v5_fleet_decisions/final.py
 ```
 
-This rebuilds the best submission in under a minute from files committed in `artifacts/`. `python verify_runs.py` checks every uploaded file the same way. Setup and the full pipelines from the raw data are in [Reproducing everything](#reproducing-everything).
+This rebuilds the best submission in under a minute from files committed in `artifacts/`. `python verify_runs.py` checks every uploaded file the same way. To retrain everything from the raw data, run `python reproduce_all.py`. Setup and expected results are in [Reproducing everything](#reproducing-everything).
 
 ---
 
@@ -40,6 +40,7 @@ PROBLEM_STATEMENT.md      the task as given
 requirements.txt          CPU pipeline (Python 3.11)
 requirements-gpu.txt      + torch for the sequence network
 verify_runs.py            rebuilds every uploaded file and checks it
+reproduce_all.py          retrains everything from the raw data and reports the differences
 data/                     competition files go here (not committed)
 versions/                 the code, one folder per uploaded run (same names as runs/)
   v0_baseline/              first pipeline
@@ -253,34 +254,56 @@ python versions/v1_lgbm_family/probe_physics.py   # 0.2962
 python versions/v4_ensemble/label_errors.py      # 617 suspected wrong labels
 ```
 
-### 3. Retrain from the raw data (v4, the base of v5)
+### 3. Retrain everything from the raw data (one command)
 
-The sequence network needs an NVIDIA GPU with CUDA and bfloat16 support (RTX 30-series or newer; 8 GB is enough). Install the CUDA build of torch in the same environment, or in a separate one:
+```bash
+python reproduce_all.py
+```
+
+This rebuilds all features, trains every model (including both sequence networks) and writes every uploaded file again. It needs all the competition files in `data/` and, for the networks, an NVIDIA GPU with CUDA and bfloat16 support (RTX 30-series or newer; 8 GB is enough). Install the CUDA build of torch first:
 
 ```bash
 pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
 ```
 
-Then run the pipeline with bash (Linux / macOS, or Git Bash / WSL on Windows):
+| Option | Use it when |
+|---|---|
+| `--no-gpu` | there is no suitable GPU: everything else is rebuilt and the saved network outputs are used (torch not needed) |
+| `--gpu-python PATH` | torch is installed in a different Python environment |
+| `--resume` | the run was interrupted or a step failed: finished steps are skipped (repeat the other options) |
 
-```bash
-bash versions/v4_ensemble/run_all.sh
-# separate GPU environment:  PY=python PY_GPU=/path/to/gpu-env/python bash versions/v4_ensemble/run_all.sh
-```
+All work happens in a new folder, `full_rebuild/`, which starts with only the code and the raw data, so no saved feature table, model output or submission is reused. Nothing else in the repository changes. Delete the folder before starting a fresh run.
 
-[`versions/v4_ensemble/run_all.sh`](versions/v4_ensemble/run_all.sh) lists every step with what it writes, and can be followed by hand in any shell. It ends by writing `runs/v4_ensemble/submission.csv` and `runs/label_errors/suspected_label_errors.csv`.
+The 30 steps, in order:
 
-Tested from a clean copy of this repository with all of `artifacts/` deleted, on a laptop (RTX 5060 8 GB), it took about 1 h 40 min: about 20 minutes of CPU steps, then about 40 minutes for each network run (5 folds × 30 epochs). What to expect:
+1. **Features (about 3 min):** ping cleaning, ship features, motion archetypes, signature features and families.
+2. **Tree models (about 5 min):** `lgb2`, `lgb3`, `et1` and the network inputs.
+3. **Sequence networks (about 80 min, GPU):** `nn1` and `nn2`, 5 folds x 30 epochs each.
+4. **Submissions v1 to v4** and the list of suspected wrong labels.
+5. **v0 baseline, then v5**, the best submission.
 
-- **CPU steps are deterministic:** features, labels, families and both LightGBM models come out identical to the committed files; ExtraTrees agrees to within 1e-15.
-- **GPU training is not bit-exact:** the retrained networks reach the same validation log-loss (1.1904 / 1.1936 against 1.1909 / 1.1933). The final submission therefore differs from the uploaded v4 on about 500 of 15,000 ships, mostly between look-alike classes. Simulating labels from the test probabilities, the expected score difference is 0.000 ± 0.003, within leaderboard noise.
-- **The label-error list is reproduced exactly** (the same 617 ships).
+Each step writes a log to `full_rebuild/logs/`. At the end, `full_rebuild/REPORT.md` shows how many of the 15,000 labels differ from each uploaded file.
 
-To get the uploaded file byte-for-byte, use the committed model outputs (step 2).
+#### Expected result
 
-To then rebuild v5 from scratch, also run the v0 baseline and `versions/v5_fleet_decisions/run_pipeline.py`; see [`versions/v5_fleet_decisions/README.md`](versions/v5_fleet_decisions/README.md).
+Measured on a laptop with an RTX 5060 8 GB: the full run took 98 minutes, and `--no-gpu` on a fresh clone took 17 minutes ([both reports](docs/FULL_REBUILD_REPORT.md)).
 
-The v0 baseline has its own run order in [`versions/v0_baseline/README.md`](versions/v0_baseline/README.md) (5 to 12 minutes on CPU; matches 14,990 of the 15,000 uploaded labels, the rest differ through floating-point rounding).
+Labels that differ from the uploaded file, out of 15,000:
+
+| Rebuilt file | Full retrain | `--no-gpu` |
+|---|---|---|
+| v1, probe, v2 | 0 | 0 |
+| v0 (three files) | 8 to 16 | 8 to 16 |
+| v3 | 306 | 0 |
+| v4 | 530 | 0 |
+| **v5 (best, 0.4361)** | 502 | **0 (file is byte-identical)** |
+| suspected wrong labels | the same 617 ships | the same 617 ships |
+
+- **The CPU pipeline repeats closely:** v1 and v2 come out with identical labels. The v0 differences come from floating-point rounding.
+- **GPU training is not bit-exact**, so v3, v4 and v5, which use the networks, differ on 2 to 4% of ships. The retrained networks are as good as the originals (out-of-fold log-loss before calibration 1.2244 / 1.2259 against 1.2235 / 1.2241), and the rebuilt v5 scores within 0.003 of the uploaded one in every validation split and scenario. The rebuilt files were not uploaded, so they have no leaderboard score.
+- **For the exact best submission**, use `--no-gpu` (from the raw data) or step 2 (from the committed outputs).
+
+`bash versions/v4_ensemble/run_all.sh` runs the v4 part alone inside the repository (it overwrites the files in `artifacts/`). The v0 and v5 run orders are in [`versions/v0_baseline/README.md`](versions/v0_baseline/README.md) and [`versions/v5_fleet_decisions/README.md`](versions/v5_fleet_decisions/README.md).
 
 ### Analysis scripts (`versions/v4_ensemble/analysis/`)
 

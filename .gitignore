@@ -51,3 +51,6 @@ versions/v0_baseline/outputs/
 
 # Files written by verify_runs.py when a rebuild differs
 *.rebuilt
+
+# Work folder of reproduce_all.py
+full_rebuild/
