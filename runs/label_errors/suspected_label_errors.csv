@@ -1,0 +1,618 @@
+ship_id,given_label,likely_label,reason
+V6B75DSG,cargo_transit,gps_spoofing,in signature family f_spoof (gps_spoofing)
+V6LSAJ3V,rendezvous_wait,gps_spoofing,in signature family f_spoof (gps_spoofing)
+V77KDZNY,sanctions_tanker,gps_spoofing,in signature family f_spoof (gps_spoofing)
+VUIJO4QV,cargo_transit,gps_spoofing,in signature family f_spoof (gps_spoofing)
+VWX4Z62P,cargo_transit,gps_spoofing,in signature family f_spoof (gps_spoofing)
+VYVW6ONB,rendezvous_wait,gps_spoofing,in signature family f_spoof (gps_spoofing)
+VZEZYKO6,cargo_transit,gps_spoofing,in signature family f_spoof (gps_spoofing)
+VZGMDMI4,cargo_transit,gps_spoofing,in signature family f_spoof (gps_spoofing)
+V32PWRL3,trawling,catch_transshipment,in signature family f_catch (catch_transshipment)
+VAXAZDMO,trawling,catch_transshipment,in signature family f_catch (catch_transshipment)
+VCDU7ERW,trawling,catch_transshipment,in signature family f_catch (catch_transshipment)
+VDJ5EVBQ,at_anchor,catch_transshipment,in signature family f_catch (catch_transshipment)
+VEK3UJ3B,mpa_fishing,catch_transshipment,in signature family f_catch (catch_transshipment)
+VGWOGMN5,trawling,catch_transshipment,in signature family f_catch (catch_transshipment)
+VGYDIMHW,trawling,catch_transshipment,in signature family f_catch (catch_transshipment)
+VKVPCQ3K,trawling,catch_transshipment,in signature family f_catch (catch_transshipment)
+VOVEILDB,rescue_assist,catch_transshipment,in signature family f_catch (catch_transshipment)
+VP2ZWX6D,trawling,catch_transshipment,in signature family f_catch (catch_transshipment)
+VQSOFM3H,going_dark,catch_transshipment,in signature family f_catch (catch_transshipment)
+V3W3T2WD,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+V4GF5TJT,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+V77IVMGU,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VBUA4WNK,at_anchor,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VDZKX35J,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VE3SVACX,catch_transshipment,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VER2UI5Q,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VFQFADRR,at_anchor,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VFYO7KJH,at_anchor,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VGD2I2CW,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VGSZ2YK4,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VK52B5CA,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VN2LGO3T,at_anchor,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VO4UUJNH,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VOQUFTNT,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VOXHS6RJ,at_anchor,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VPTV25RI,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VQYVP7OH,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VS2LWQGB,at_anchor,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VT2PS4YD,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VV6CZRKG,at_anchor,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VVIOJVCJ,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VW5SFVBM,rendezvous_wait,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VWD65OEC,at_anchor,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VYOHDUZK,at_anchor,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VYSIR4VU,purse_seining,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VZ3A3BKE,at_anchor,fuel_transfer,in signature family f_fuel (fuel_transfer)
+VZHLE6P5,at_anchor,fuel_transfer,in signature family f_fuel (fuel_transfer)
+V6GTG7PF,trawling,going_dark,in signature family f_dark (going_dark)
+VAVLOGXW,trawling,going_dark,in signature family f_dark (going_dark)
+VCZ7X7DO,sanctions_tanker,going_dark,in signature family f_dark (going_dark)
+VGAOS5JN,trawling,going_dark,in signature family f_dark (going_dark)
+VIGBM7CH,trawling,going_dark,in signature family f_dark (going_dark)
+VISJCW7I,trawling,going_dark,in signature family f_dark (going_dark)
+VJTORD4A,trawling,going_dark,in signature family f_dark (going_dark)
+VOFKRXF4,trawling,going_dark,in signature family f_dark (going_dark)
+VR2TN3HX,trawling,going_dark,in signature family f_dark (going_dark)
+VVS4CWFY,trawling,going_dark,in signature family f_dark (going_dark)
+VXQALSMU,gps_spoofing,going_dark,in signature family f_dark (going_dark)
+V4JOYFAQ,at_anchor,mpa_fishing,in signature family f_mpa (mpa_fishing)
+V74IVYC4,trawling,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VATHRRZV,drifting_breakdown,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VCD4FEFS,longlining,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VCSUE4M5,trawling,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VDCFMULE,at_anchor,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VDGNHYSK,at_anchor,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VFW43QJY,trawling,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VI4TJCRJ,at_anchor,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VJLSYQVT,trawling,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VMNQVSPQ,trawling,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VPMA7FRL,at_anchor,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VQZQ5WR6,trawling,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VS6LP4WX,purse_seining,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VSB2EOS5,catch_transshipment,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VTU2QPLQ,trawling,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VW7DQVKA,at_anchor,mpa_fishing,in signature family f_mpa (mpa_fishing)
+VWSK25MO,rendezvous_wait,mpa_fishing,in signature family f_mpa (mpa_fishing)
+V2ODEC3B,tanker_transit,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+V2PCVFX2,tanker_transit,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+V2RBMENP,tanker_transit,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+V5DMU3SO,tanker_transit,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VA5GMSKS,going_dark,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VEIKO24W,tanker_transit,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VF2X2P3K,tanker_transit,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VFB5FPYJ,tanker_transit,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VFORVTTN,tanker_transit,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VFQ3PDTT,purse_seining,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VFVVEOGQ,longlining,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VGQANGB3,purse_seining,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VHERLUE7,purse_seining,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VHVO4LUA,drifting_breakdown,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VJNWN7MK,tanker_transit,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VKITPSI7,tanker_transit,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VMMTXF2N,tanker_transit,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VORTRURZ,tanker_transit,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VOU6PKWT,tanker_transit,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VPHPWPZV,fuel_transfer,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VROH52TX,mpa_fishing,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VT6WQZTT,purse_seining,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VTKI2I6Q,fuel_transfer,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+VVO6H2C5,purse_seining,sanctions_tanker,in signature family f_sanction (sanctions_tanker)
+V4VZXACF,research_survey,catch_transshipment,mutual meeting partner VNVZETEB labelled catch_transshipment
+V566VCHV,drifting_breakdown,rescue_assist,mutual meeting partner VROFXEHP labelled rescue_assist
+V6GLA36M,trawling,catch_transshipment,mutual meeting partner VRCAUD5E labelled catch_transshipment
+V7CZJHB3,at_anchor,fuel_transfer,mutual meeting partner V3BHSW5O labelled fuel_transfer
+V7RNRB7N,trawling,catch_transshipment,mutual meeting partner VEBJOWNH labelled catch_transshipment
+V7ZYSZGR,mpa_fishing,catch_transshipment,mutual meeting partner VOYKY6QG labelled catch_transshipment
+VAUMG6JA,cargo_transit,rescue_assist,mutual meeting partner V3KBQC5N labelled rescue_assist
+VBPQQ5U3,rendezvous_wait,catch_transshipment,mutual meeting partner VYBJRFMC labelled catch_transshipment
+VD3JUKYB,at_anchor,fuel_transfer,mutual meeting partner V2K6ITBA labelled fuel_transfer
+VG6LDIIY,tanker_transit,identity_swap,mutual meeting partner VIHVBJHV labelled identity_swap
+VGCIWVT2,rendezvous_wait,fuel_transfer,mutual meeting partner VPY3IBSL labelled fuel_transfer
+VJ5LW2BP,drifting_breakdown,fuel_transfer,mutual meeting partner V5ZLECAA labelled fuel_transfer
+VJX4VMCZ,longlining,fuel_transfer,mutual meeting partner VG2MQ7AY labelled fuel_transfer
+VK45SB4G,rendezvous_wait,fuel_transfer,mutual meeting partner VX7OIJTU labelled fuel_transfer
+VK4RMB4J,rendezvous_wait,fuel_transfer,mutual meeting partner VSGP6JMX labelled fuel_transfer
+VLPXZJM4,going_dark,catch_transshipment,mutual meeting partner VDIM2U6B labelled catch_transshipment
+VLYJRCYI,trawling,catch_transshipment,mutual meeting partner V6GOIB6Q labelled catch_transshipment
+VM6J6TR6,at_anchor,fuel_transfer,mutual meeting partner VOSA6MJ3 labelled fuel_transfer
+VQCS2NC4,purse_seining,catch_transshipment,mutual meeting partner VKL2S5SP labelled catch_transshipment
+VRINBXEX,at_anchor,fuel_transfer,mutual meeting partner V4XE34CP labelled fuel_transfer
+VULQFJ3Z,at_anchor,fuel_transfer,mutual meeting partner VK6ZM5Z4 labelled fuel_transfer
+VV2UBZP5,trawling,catch_transshipment,mutual meeting partner VHHQONUB labelled catch_transshipment
+VYW73LEF,drifting_breakdown,fuel_transfer,mutual meeting partner VH7O46CK labelled fuel_transfer
+VZHISOAG,drifting_breakdown,rescue_assist,mutual meeting partner VZN2P3MV labelled rescue_assist
+V23JFYMM,fuel_transfer,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+V24BSBU4,gps_spoofing,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.60"
+V2DVWSSG,tanker_transit,trawling,"model: p(given)=0.002, p(trawling)=0.79"
+V2FE6MOH,mpa_fishing,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.56"
+V2NX6AJ2,gps_spoofing,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.55"
+V2OWKWI3,identity_swap,cargo_transit,"model: p(given)=0.003, p(cargo_transit)=0.59"
+V2QP3ZIC,fuel_transfer,tanker_transit,"model: p(given)=0.002, p(tanker_transit)=0.50"
+V2QVBECL,sanctions_tanker,trawling,"model: p(given)=0.001, p(trawling)=0.85"
+V2XBFH47,catch_transshipment,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.57"
+V2ZRHVCS,cargo_transit,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.53"
+V35MI4ML,cargo_transit,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.55"
+V37IUQ4E,rendezvous_wait,trawling,"model: p(given)=0.002, p(trawling)=0.82"
+V3AJGVBQ,fuel_transfer,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.90"
+V3DNNIJM,tanker_transit,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.56"
+V3H6EOI6,drifting_breakdown,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+V3KBQC5N,rescue_assist,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.57"
+V3O443KE,gps_spoofing,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.60"
+V3RTDEG4,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.57"
+V3SY63QC,unlicensed_fishing,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.57"
+V42E4BUL,gps_spoofing,cargo_transit,"model: p(given)=0.003, p(cargo_transit)=0.60"
+V42ZAMXW,rendezvous_wait,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+V43ETQVP,sanctions_tanker,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+V43F4E44,catch_transshipment,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.59"
+V44TWVZ7,fuel_transfer,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.58"
+V47R46EF,mpa_fishing,trawling,"model: p(given)=0.001, p(trawling)=0.84"
+V4MEHKOA,identity_swap,tanker_transit,"model: p(given)=0.004, p(tanker_transit)=0.53"
+V4MQULYD,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.55"
+V4W3MCLX,mpa_fishing,drifting_breakdown,"model: p(given)=0.001, p(drifting_breakdown)=0.69"
+V4WAO2UC,catch_transshipment,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.60"
+V4XV5JZ2,at_anchor,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.63"
+V55FVGTU,cargo_transit,fuel_transfer,"model: p(given)=0.002, p(fuel_transfer)=0.89"
+V55VGPNC,unlicensed_fishing,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.58"
+V5ADOU2G,tanker_transit,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.52"
+V5L6P572,unlicensed_fishing,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.52"
+V5RSHWH6,research_survey,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.55"
+V5TWFA6V,mpa_fishing,trawling,"model: p(given)=0.001, p(trawling)=0.83"
+V5UPCADZ,identity_swap,trawling,"model: p(given)=0.001, p(trawling)=0.84"
+V5WFBIEI,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.63"
+V5WLTDG7,fuel_transfer,trawling,"model: p(given)=0.002, p(trawling)=0.83"
+V5XR3XUR,going_dark,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.63"
+V634QDIP,research_survey,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.56"
+V64PWDOG,longlining,trawling,"model: p(given)=0.001, p(trawling)=0.85"
+V66E3QKG,sanctions_tanker,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.54"
+V6EJJXRY,identity_swap,cargo_transit,"model: p(given)=0.003, p(cargo_transit)=0.60"
+V6GQ323T,longlining,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.57"
+V6KBPPYC,going_dark,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+V6L42HLT,gps_spoofing,cargo_transit,"model: p(given)=0.003, p(cargo_transit)=0.54"
+V6MK335B,gps_spoofing,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.56"
+V6N4UVTY,rescue_assist,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.61"
+V6NRDQ46,longlining,trawling,"model: p(given)=0.001, p(trawling)=0.83"
+V6QDNAD5,cargo_transit,trawling,"model: p(given)=0.001, p(trawling)=0.84"
+V6V335TW,rescue_assist,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.56"
+V6XOUG3Y,sanctions_tanker,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+V6XVLVXO,drifting_breakdown,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.57"
+V72ZNHCZ,cargo_transit,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.59"
+V73NBIK4,rescue_assist,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.94"
+V75MN5KQ,at_anchor,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.58"
+V7FM56XE,gps_spoofing,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.59"
+V7FUH2KH,mpa_fishing,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.62"
+V7G2B3TY,rendezvous_wait,trawling,"model: p(given)=0.002, p(trawling)=0.85"
+V7GEZ7H2,gps_spoofing,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.57"
+V7GLYZBK,mpa_fishing,trawling,"model: p(given)=0.001, p(trawling)=0.84"
+V7LBBPRY,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.53"
+V7MPBTDZ,rescue_assist,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.60"
+V7P7VNES,rescue_assist,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.64"
+V7S7FMQB,purse_seining,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.64"
+V7TEA5HX,fuel_transfer,trawling,"model: p(given)=0.001, p(trawling)=0.84"
+V7WI7W6W,catch_transshipment,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.63"
+VA2CG5HR,rendezvous_wait,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.61"
+VA2H7OSV,sanctions_tanker,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.66"
+VAADEDSI,mpa_fishing,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.62"
+VAB6TORA,longlining,trawling,"model: p(given)=0.002, p(trawling)=0.83"
+VAGICRU6,rendezvous_wait,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.52"
+VAGTZCTP,drifting_breakdown,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.63"
+VAHVS2Q6,catch_transshipment,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.62"
+VAJDWZVT,identity_swap,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.56"
+VAK4VGMG,cargo_transit,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.54"
+VALJTIY7,fuel_transfer,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.51"
+VALTYT3F,rendezvous_wait,trawling,"model: p(given)=0.001, p(trawling)=0.84"
+VAPHJEWY,research_survey,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.86"
+VATX6JFN,gps_spoofing,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.53"
+VAUTFTXU,longlining,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.52"
+VAUVBCUL,cargo_transit,trawling,"model: p(given)=0.001, p(trawling)=0.83"
+VAWQZBYD,fuel_transfer,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.55"
+VAXD26EQ,catch_transshipment,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.92"
+VAZBMS7P,at_anchor,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.60"
+VB5MSSVF,fuel_transfer,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.59"
+VB6RQ66Z,cargo_transit,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.55"
+VBFTEZIX,sanctions_tanker,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.61"
+VBFVMWZP,longlining,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.60"
+VBIJZH5I,unlicensed_fishing,purse_seining,"model: p(given)=0.003, p(purse_seining)=0.55"
+VBLE3DJP,at_anchor,going_dark,"model: p(given)=0.003, p(going_dark)=0.69"
+VBRHKPV6,mpa_fishing,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.57"
+VBYIM7GR,mpa_fishing,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.54"
+VC6A5DDW,trawling,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.58"
+VCDNGMQA,research_survey,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.54"
+VCELZFWK,rendezvous_wait,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.56"
+VCGKD4DY,drifting_breakdown,trawling,"model: p(given)=0.001, p(trawling)=0.86"
+VCHRMVM3,trawling,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.60"
+VCIYC6E4,research_survey,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.56"
+VCJIHSYV,cargo_transit,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.67"
+VCJZ2VME,catch_transshipment,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.67"
+VCLSLQ3O,going_dark,trawling,"model: p(given)=0.001, p(trawling)=0.85"
+VCO2TSLC,cargo_transit,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.52"
+VCPRM4WB,catch_transshipment,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.92"
+VCT5GHFJ,mpa_fishing,cargo_transit,"model: p(given)=0.000, p(cargo_transit)=0.60"
+VCWEU3CQ,rescue_assist,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+VD537STB,longlining,trawling,"model: p(given)=0.001, p(trawling)=0.84"
+VD6O7ZNZ,sanctions_tanker,cargo_transit,"model: p(given)=0.008, p(cargo_transit)=0.52"
+VD7CUVRI,identity_swap,at_anchor,"model: p(given)=0.003, p(at_anchor)=0.51"
+VDAJDLME,drifting_breakdown,trawling,"model: p(given)=0.002, p(trawling)=0.83"
+VDDKQASK,research_survey,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.52"
+VDF5DV73,longlining,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.56"
+VDFXCUON,identity_swap,cargo_transit,"model: p(given)=0.003, p(cargo_transit)=0.56"
+VDJWSS35,going_dark,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+VDNWPI5W,going_dark,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.54"
+VDNYMOPS,trawling,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.55"
+VDO4AFJT,going_dark,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.58"
+VDSOC2EK,rendezvous_wait,drifting_breakdown,"model: p(given)=0.005, p(drifting_breakdown)=0.71"
+VDWX2URH,fuel_transfer,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+VDXOSTEI,catch_transshipment,tanker_transit,"model: p(given)=0.001, p(tanker_transit)=0.52"
+VE5ULNXD,trawling,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.59"
+VE6RBF6D,research_survey,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.60"
+VECJSOFQ,gps_spoofing,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.54"
+VECXMGYQ,drifting_breakdown,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.58"
+VEH27S2C,cargo_transit,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.53"
+VEHJDIDX,identity_swap,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.50"
+VEKOISEP,drifting_breakdown,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.90"
+VEOXUTTC,tanker_transit,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.52"
+VEQXMWVN,research_survey,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.57"
+VESWR5F5,unlicensed_fishing,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.59"
+VET5IUEA,longlining,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.59"
+VETXUOKK,sanctions_tanker,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.59"
+VEVZX32R,sanctions_tanker,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.55"
+VEZME2JV,fuel_transfer,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.68"
+VF2GGO7Q,gps_spoofing,at_anchor,"model: p(given)=0.003, p(at_anchor)=0.53"
+VF3VUBKX,catch_transshipment,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.60"
+VFACF2FT,research_survey,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.63"
+VFDMT2TV,going_dark,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.53"
+VFDOADSK,trawling,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.58"
+VFEESBJW,at_anchor,cargo_transit,"model: p(given)=0.003, p(cargo_transit)=0.54"
+VFG6XY62,identity_swap,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.59"
+VFK3IXCA,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.55"
+VFNDRH34,at_anchor,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.58"
+VFPJFQKR,unlicensed_fishing,tanker_transit,"model: p(given)=0.001, p(tanker_transit)=0.51"
+VFPTJAEJ,sanctions_tanker,trawling,"model: p(given)=0.002, p(trawling)=0.83"
+VFUTFN5T,trawling,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.56"
+VG2JAVGV,catch_transshipment,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.52"
+VG5D44ZS,at_anchor,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.54"
+VGJEP75K,mpa_fishing,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+VGPIXFW3,identity_swap,tanker_transit,"model: p(given)=0.003, p(tanker_transit)=0.52"
+VGTESV3D,longlining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.64"
+VGUGHVYO,rendezvous_wait,trawling,"model: p(given)=0.001, p(trawling)=0.84"
+VGUVXMCE,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.56"
+VGWT4RH5,trawling,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.54"
+VH32N4W4,sanctions_tanker,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.52"
+VH3JQI2E,longlining,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.58"
+VHB63KUY,rescue_assist,purse_seining,"model: p(given)=0.003, p(purse_seining)=0.91"
+VHFGBTJJ,unlicensed_fishing,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.60"
+VHK32JLC,identity_swap,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.59"
+VHNMXDQA,identity_swap,at_anchor,"model: p(given)=0.003, p(at_anchor)=0.57"
+VHNTNACH,mpa_fishing,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.55"
+VHOPI3NO,gps_spoofing,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.60"
+VHOQKDZL,gps_spoofing,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.56"
+VHQRL3LR,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.64"
+VHXROC67,unlicensed_fishing,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.57"
+VI46ALD7,identity_swap,tanker_transit,"model: p(given)=0.003, p(tanker_transit)=0.51"
+VI4AQCAY,unlicensed_fishing,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.93"
+VI567Q4A,at_anchor,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.53"
+VI5G3QPT,tanker_transit,trawling,"model: p(given)=0.003, p(trawling)=0.83"
+VI7KZLIV,catch_transshipment,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.59"
+VIIGHENA,drifting_breakdown,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.52"
+VIL52432,at_anchor,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.58"
+VILA6WGT,research_survey,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.59"
+VIO5MMEB,research_survey,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.59"
+VITVTTJF,rendezvous_wait,trawling,"model: p(given)=0.002, p(trawling)=0.83"
+VJ2KC3UM,gps_spoofing,trawling,"model: p(given)=0.000, p(trawling)=0.84"
+VJRJ7ZRZ,tanker_transit,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.55"
+VJRNZ4MG,identity_swap,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.58"
+VJRUNJJG,cargo_transit,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.57"
+VJT4X3BV,trawling,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.56"
+VJXXWXJR,unlicensed_fishing,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.58"
+VJZQC45I,going_dark,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.90"
+VK37MZNP,going_dark,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.56"
+VK3YLUKY,at_anchor,trawling,"model: p(given)=0.001, p(trawling)=0.84"
+VKCBSXNF,longlining,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.55"
+VKDU5JIF,longlining,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.60"
+VKEQFRNK,fuel_transfer,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+VKJJYQN5,longlining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.62"
+VKJVLLRN,rescue_assist,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.55"
+VKKPGIL7,going_dark,trawling,"model: p(given)=0.002, p(trawling)=0.83"
+VKKSNXUS,tanker_transit,trawling,"model: p(given)=0.003, p(trawling)=0.84"
+VKLBCXVS,rendezvous_wait,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.53"
+VKN5Z4LS,longlining,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.61"
+VKR2KHBJ,gps_spoofing,cargo_transit,"model: p(given)=0.003, p(cargo_transit)=0.58"
+VKRH5YLE,at_anchor,trawling,"model: p(given)=0.001, p(trawling)=0.84"
+VKTY3GS4,drifting_breakdown,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+VKYUMTLU,gps_spoofing,cargo_transit,"model: p(given)=0.003, p(cargo_transit)=0.52"
+VL2ZRBPV,cargo_transit,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.52"
+VL3A6TDA,purse_seining,trawling,"model: p(given)=0.001, p(trawling)=0.84"
+VL5WXVFP,unlicensed_fishing,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.59"
+VL6UHWR7,drifting_breakdown,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+VLB5GC6O,going_dark,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+VLCF6G3S,fuel_transfer,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.57"
+VLF3EJ4T,gps_spoofing,cargo_transit,"model: p(given)=0.003, p(cargo_transit)=0.57"
+VLFADXS2,going_dark,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.64"
+VLHKY6AI,mpa_fishing,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.54"
+VLHTYBE6,longlining,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.98"
+VLQVDKKP,fuel_transfer,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.57"
+VLRJKJTL,gps_spoofing,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.57"
+VLVLXHMI,cargo_transit,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.61"
+VLWPZSPC,rescue_assist,trawling,"model: p(given)=0.001, p(trawling)=0.84"
+VLYX56CM,cargo_transit,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.61"
+VLZP2EEK,fuel_transfer,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.92"
+VM5ZMYG7,tanker_transit,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.56"
+VM6RBGZA,drifting_breakdown,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.60"
+VMEQLLZH,longlining,tanker_transit,"model: p(given)=0.002, p(tanker_transit)=0.61"
+VMFOV2JK,identity_swap,trawling,"model: p(given)=0.001, p(trawling)=0.83"
+VMJOB4O7,drifting_breakdown,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.52"
+VMRXYBAZ,identity_swap,cargo_transit,"model: p(given)=0.005, p(cargo_transit)=0.51"
+VMSGPP45,rescue_assist,trawling,"model: p(given)=0.002, p(trawling)=0.83"
+VMSUGZ7W,unlicensed_fishing,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.52"
+VMUSICDO,at_anchor,cargo_transit,"model: p(given)=0.003, p(cargo_transit)=0.60"
+VMXEYPWV,tanker_transit,at_anchor,"model: p(given)=0.000, p(at_anchor)=0.62"
+VMZX5SMC,sanctions_tanker,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.60"
+VN7CMOOZ,identity_swap,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.56"
+VNDNLFWP,going_dark,tanker_transit,"model: p(given)=0.002, p(tanker_transit)=0.53"
+VNEHQ4CJ,gps_spoofing,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.54"
+VNIILMSZ,purse_seining,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+VNJ6J5T5,rendezvous_wait,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+VNNOZDCG,rescue_assist,trawling,"model: p(given)=0.001, p(trawling)=0.83"
+VNUK4GA3,sanctions_tanker,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.55"
+VNVW2B7Y,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.62"
+VO35LATN,unlicensed_fishing,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.55"
+VO6JNYAJ,unlicensed_fishing,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.90"
+VO6XXHN4,identity_swap,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.62"
+VOD746XL,research_survey,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.56"
+VOFVPCPT,research_survey,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.69"
+VOKKAVI5,drifting_breakdown,trawling,"model: p(given)=0.001, p(trawling)=0.83"
+VOMH4WN3,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.55"
+VOOHDZU5,at_anchor,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+VOU7W2PR,sanctions_tanker,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.63"
+VOYXQU37,mpa_fishing,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+VOZPNJKN,mpa_fishing,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.58"
+VP2JOZW6,unlicensed_fishing,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+VP2M45SX,catch_transshipment,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.53"
+VP6PZUY2,identity_swap,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.60"
+VPLJZWHN,mpa_fishing,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.59"
+VPNNDEPC,trawling,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.54"
+VPU347PL,cargo_transit,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.61"
+VPVBEXAR,catch_transshipment,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.60"
+VPXYYSUS,going_dark,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.51"
+VPZZW77F,fuel_transfer,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.63"
+VQ252FNA,unlicensed_fishing,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.56"
+VQ4NU6DI,unlicensed_fishing,drifting_breakdown,"model: p(given)=0.002, p(drifting_breakdown)=0.69"
+VQ6CKQUU,going_dark,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.55"
+VQ77IKSR,purse_seining,trawling,"model: p(given)=0.001, p(trawling)=0.83"
+VQE5XLTF,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.62"
+VQF52E4I,drifting_breakdown,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.60"
+VQID3HVZ,drifting_breakdown,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.54"
+VQYSOZSF,unlicensed_fishing,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+VR3OZINW,going_dark,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.57"
+VR47DO7B,going_dark,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.54"
+VR4XW36H,identity_swap,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.63"
+VRCA6ZJF,going_dark,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.64"
+VRERFPOS,trawling,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.56"
+VRGD6M6C,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.55"
+VRGQR3LD,catch_transshipment,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.59"
+VRI4QO2P,drifting_breakdown,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.54"
+VRKJCT4L,gps_spoofing,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.56"
+VRKTCJ22,mpa_fishing,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+VRMPD3DV,gps_spoofing,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.61"
+VRO4YALG,identity_swap,at_anchor,"model: p(given)=0.004, p(at_anchor)=0.56"
+VRPVTL7O,at_anchor,purse_seining,"model: p(given)=0.003, p(purse_seining)=0.66"
+VRQ5AOKJ,rendezvous_wait,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.58"
+VRQHHSSI,unlicensed_fishing,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.65"
+VRRTMFUN,tanker_transit,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.62"
+VRSWUMYX,mpa_fishing,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.57"
+VRV73EML,rendezvous_wait,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.60"
+VRVHU3BE,fuel_transfer,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+VS5YFGIF,research_survey,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.51"
+VSB35BME,longlining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.61"
+VSDYJ4RD,sanctions_tanker,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.60"
+VSGDXALC,unlicensed_fishing,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.91"
+VSGP6JMX,fuel_transfer,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.63"
+VSJAOQ5X,drifting_breakdown,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.60"
+VSN2MYCE,tanker_transit,trawling,"model: p(given)=0.001, p(trawling)=0.72"
+VSQ2UHXT,sanctions_tanker,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.57"
+VSSEBMH3,unlicensed_fishing,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.59"
+VSSYESDJ,gps_spoofing,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.56"
+VSTDTQBJ,identity_swap,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.57"
+VSTU5PS7,identity_swap,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.92"
+VSWEHPD6,fuel_transfer,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+VSXF255C,at_anchor,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+VSZG4GCL,catch_transshipment,trawling,"model: p(given)=0.000, p(trawling)=0.84"
+VT4C574P,at_anchor,purse_seining,"model: p(given)=0.003, p(purse_seining)=0.61"
+VTABDXC2,identity_swap,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.58"
+VTEAP6UL,mpa_fishing,purse_seining,"model: p(given)=0.000, p(purse_seining)=0.91"
+VTG5TB5V,trawling,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.58"
+VTH4RVAS,unlicensed_fishing,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.60"
+VTJ3BKFR,catch_transshipment,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.54"
+VTP4PKMZ,purse_seining,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.58"
+VTSXMD5A,at_anchor,cargo_transit,"model: p(given)=0.003, p(cargo_transit)=0.56"
+VTTRNH5P,trawling,drifting_breakdown,"model: p(given)=0.004, p(drifting_breakdown)=0.68"
+VTU2OZM4,mpa_fishing,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.58"
+VU7OPZ7O,trawling,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.62"
+VUKJGVBI,at_anchor,purse_seining,"model: p(given)=0.003, p(purse_seining)=0.53"
+VULG5TLZ,gps_spoofing,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.60"
+VUM5Z4GT,going_dark,trawling,"model: p(given)=0.001, p(trawling)=0.83"
+VUOL6QTM,research_survey,drifting_breakdown,"model: p(given)=0.001, p(drifting_breakdown)=0.67"
+VUSEEPEE,at_anchor,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+VUVZ6TNZ,sanctions_tanker,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.65"
+VV2DLAVH,at_anchor,purse_seining,"model: p(given)=0.003, p(purse_seining)=0.62"
+VV7R3D6P,going_dark,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.55"
+VVBF2GJW,identity_swap,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.60"
+VVEYBNAD,purse_seining,tanker_transit,"model: p(given)=0.002, p(tanker_transit)=0.50"
+VVJR44BD,cargo_transit,trawling,"model: p(given)=0.001, p(trawling)=0.84"
+VVKCGUFM,unlicensed_fishing,trawling,"model: p(given)=0.001, p(trawling)=0.89"
+VVMCYNWA,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.56"
+VVMMW5GV,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.55"
+VVMQOBGB,at_anchor,cargo_transit,"model: p(given)=0.003, p(cargo_transit)=0.53"
+VVO2JLUV,going_dark,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+VVQH5GSR,tanker_transit,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.51"
+VVTCF7U3,rescue_assist,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.56"
+VVUGMCJC,purse_seining,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.60"
+VVV5QGPM,catch_transshipment,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.60"
+VVXDXL6A,at_anchor,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+VW2QWUKI,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.63"
+VW2W3IJP,research_survey,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.55"
+VW55UJBB,trawling,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.63"
+VWHVH55T,going_dark,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.58"
+VWIYSHYD,drifting_breakdown,purse_seining,"model: p(given)=0.002, p(purse_seining)=0.51"
+VWKV2P43,gps_spoofing,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.54"
+VWO4XZVB,at_anchor,purse_seining,"model: p(given)=0.003, p(purse_seining)=0.54"
+VWSKKMYE,purse_seining,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.56"
+VX2R7KVB,rescue_assist,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.60"
+VX2WUREB,going_dark,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.54"
+VX3DBA32,cargo_transit,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.62"
+VX3IJVTH,rescue_assist,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.52"
+VX3ZXKHQ,sanctions_tanker,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.54"
+VXGQAEII,cargo_transit,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.53"
+VXQ5HLS4,going_dark,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.62"
+VXRCHJD4,rescue_assist,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+VXRZA7YM,gps_spoofing,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.57"
+VXU6E4UK,purse_seining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.55"
+VXZ6T7DC,purse_seining,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.53"
+VY2YTM7Z,rescue_assist,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.58"
+VY3S2ULQ,longlining,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.62"
+VY6XMKBT,catch_transshipment,tanker_transit,"model: p(given)=0.001, p(tanker_transit)=0.51"
+VYBJRFMC,catch_transshipment,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.61"
+VYCLT2UA,trawling,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.56"
+VYEXT7JL,longlining,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.57"
+VYJZVXEM,unlicensed_fishing,at_anchor,"model: p(given)=0.001, p(at_anchor)=0.57"
+VYKKFLDE,purse_seining,trawling,"model: p(given)=0.001, p(trawling)=0.84"
+VYN5QNXF,at_anchor,purse_seining,"model: p(given)=0.001, p(purse_seining)=0.94"
+VYNDC2P7,tanker_transit,trawling,"model: p(given)=0.002, p(trawling)=0.83"
+VYPJGKYL,rendezvous_wait,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+VYT2RNK5,research_survey,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.58"
+VZ7INJ5N,cargo_transit,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.55"
+VZAECC6I,research_survey,cargo_transit,"model: p(given)=0.001, p(cargo_transit)=0.60"
+VZAJJFPN,rendezvous_wait,trawling,"model: p(given)=0.002, p(trawling)=0.84"
+VZCSLTCJ,mpa_fishing,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.58"
+VZN6MBYO,gps_spoofing,purse_seining,"model: p(given)=0.000, p(purse_seining)=0.92"
+VZWWP4TN,research_survey,at_anchor,"model: p(given)=0.002, p(at_anchor)=0.55"
+VZWXUVJZ,drifting_breakdown,cargo_transit,"model: p(given)=0.002, p(cargo_transit)=0.59"
+VXYRH4LA,trawling,catch_transshipment,label-file neighbour VVV5QGPM is an unpaired catch_transshipment; pair partners share a label
+VLK3Y7JW,trawling,catch_transshipment,label-file neighbour VS2JFSY6 is an unpaired catch_transshipment; pair partners share a label
+VRF6D2AM,rendezvous_wait,fuel_transfer,label-file neighbour VOSA6MJ3 is an unpaired fuel_transfer; pair partners share a label
+VJBIAKBF,going_dark,catch_transshipment,label-file neighbour VOKDG3VL is an unpaired catch_transshipment; pair partners share a label
+V3F6NECZ,rendezvous_wait,fuel_transfer,label-file neighbour V4ASV5U2 is an unpaired fuel_transfer; pair partners share a label
+VYTM3N4T,cargo_transit,identity_swap,label-file neighbour V4DVV33Z is an unpaired identity_swap; pair partners share a label
+VAP4LNCV,rendezvous_wait,fuel_transfer,label-file neighbour VCBZ4VZC is an unpaired fuel_transfer; pair partners share a label
+VRY5KN47,at_anchor,fuel_transfer,label-file neighbour VALJTIY7 is an unpaired fuel_transfer; pair partners share a label
+VMYBMZPM,trawling,catch_transshipment,label-file neighbour V2XBFH47 is an unpaired catch_transshipment; pair partners share a label
+VV45T3F6,trawling,catch_transshipment,label-file neighbour VN5B6WYU is an unpaired catch_transshipment; pair partners share a label
+V4JMS6W6,rendezvous_wait,fuel_transfer,label-file neighbour V3GYZQLQ is an unpaired fuel_transfer; pair partners share a label
+VID2MBWK,going_dark,catch_transshipment,label-file neighbour VTJ3BKFR is an unpaired catch_transshipment; pair partners share a label
+VZJGIBWD,trawling,catch_transshipment,label-file neighbour VYDT3ZV3 is an unpaired catch_transshipment; pair partners share a label
+VKTPVFI3,rendezvous_wait,fuel_transfer,label-file neighbour VWEIUO5D is an unpaired fuel_transfer; pair partners share a label
+VLQHRK4W,drifting_breakdown,rescue_assist,label-file neighbour VYLLB5CO is an unpaired rescue_assist; pair partners share a label
+VTZ6SARZ,at_anchor,fuel_transfer,label-file neighbour VSWEHPD6 is an unpaired fuel_transfer; pair partners share a label
+V5HRZMMJ,cargo_transit,identity_swap,label-file neighbour VAJDWZVT is an unpaired identity_swap; pair partners share a label
+V3LDUPQ4,trawling,catch_transshipment,label-file neighbour VVB47H2J is an unpaired catch_transshipment; pair partners share a label
+VVD775R4,at_anchor,fuel_transfer,label-file neighbour VUWHTMRJ is an unpaired fuel_transfer; pair partners share a label
+VKPHXV6J,trawling,catch_transshipment,label-file neighbour VAU7Q3IP is an unpaired catch_transshipment; pair partners share a label
+VZSRWBIC,rendezvous_wait,fuel_transfer,label-file neighbour VTMYZTWN is an unpaired fuel_transfer; pair partners share a label
+VJ7JIUA4,at_anchor,fuel_transfer,label-file neighbour VDMZABLX is an unpaired fuel_transfer; pair partners share a label
+VD5FTBKJ,rendezvous_wait,fuel_transfer,label-file neighbour VBZJRW3M is an unpaired fuel_transfer; pair partners share a label
+VZBTYOVE,at_anchor,fuel_transfer,label-file neighbour VSGP6JMX is an unpaired fuel_transfer; pair partners share a label
+VCXJC32U,drifting_breakdown,fuel_transfer,label-file neighbour VPZZW77F is an unpaired fuel_transfer; pair partners share a label
+VHHHBENU,trawling,catch_transshipment,label-file neighbour VRSTYFZ7 is an unpaired catch_transshipment; pair partners share a label
+VDV6GBWT,trawling,catch_transshipment,label-file neighbour VI2CUKF3 is an unpaired catch_transshipment; pair partners share a label
+VB3CC3JM,drifting_breakdown,rescue_assist,label-file neighbour V6N4UVTY is an unpaired rescue_assist; pair partners share a label
+V2PGSCPK,trawling,catch_transshipment,label-file neighbour VAYVJ33O is an unpaired catch_transshipment; pair partners share a label
+VSBNIISM,rendezvous_wait,fuel_transfer,label-file neighbour VOELXQDA is an unpaired fuel_transfer; pair partners share a label
+VRQU6XPW,rendezvous_wait,fuel_transfer,label-file neighbour VHPCSDKT is an unpaired fuel_transfer; pair partners share a label
+V3FPKNE4,trawling,catch_transshipment,label-file neighbour VEFOMYWG is an unpaired catch_transshipment; pair partners share a label
+V3VQQJN2,at_anchor,fuel_transfer,label-file neighbour VF34KRYU is an unpaired fuel_transfer; pair partners share a label
+VNHIVA6E,rendezvous_wait,fuel_transfer,label-file neighbour VXRDDQ54 is an unpaired fuel_transfer; pair partners share a label
+VTT4ZCAA,trawling,catch_transshipment,label-file neighbour VEM6TCEQ is an unpaired catch_transshipment; pair partners share a label
+V6FPJVEB,cargo_transit,identity_swap,label-file neighbour VF3W6XZR is an unpaired identity_swap; pair partners share a label
+VKIH3LRT,tanker_transit,identity_swap,label-file neighbour VO6XXHN4 is an unpaired identity_swap; pair partners share a label
+VSNGIURM,trawling,catch_transshipment,label-file neighbour VENVJ57P is an unpaired catch_transshipment; pair partners share a label
+VQGPO5J4,tanker_transit,identity_swap,label-file neighbour VJRNZ4MG is an unpaired identity_swap; pair partners share a label
+VUWGLAT3,trawling,catch_transshipment,label-file neighbour VNZW6U6K is an unpaired catch_transshipment; pair partners share a label
+VO7CIGZ3,rendezvous_wait,fuel_transfer,label-file neighbour VGI3AII2 is an unpaired fuel_transfer; pair partners share a label
+VAHFYCHO,rendezvous_wait,fuel_transfer,label-file neighbour VADNT7Z3 is an unpaired fuel_transfer; pair partners share a label
+VW7MPY2R,at_anchor,fuel_transfer,label-file neighbour VJJH2YHT is an unpaired fuel_transfer; pair partners share a label
+VVDEHQWH,trawling,catch_transshipment,label-file neighbour VF3VUBKX is an unpaired catch_transshipment; pair partners share a label
+V4WNCKEE,cargo_transit,identity_swap,label-file neighbour VATO74UQ is an unpaired identity_swap; pair partners share a label
+VHEFT5T3,rendezvous_wait,fuel_transfer,label-file neighbour VQPNASBV is an unpaired fuel_transfer; pair partners share a label
+VCNH4EA5,drifting_breakdown,rescue_assist,label-file neighbour V2OBELYO is an unpaired rescue_assist; pair partners share a label
+VMWX2Q5E,trawling,catch_transshipment,label-file neighbour VGHQJ4OA is an unpaired catch_transshipment; pair partners share a label
+VKA7QUV6,rendezvous_wait,fuel_transfer,label-file neighbour VRGNGQ6Z is an unpaired fuel_transfer; pair partners share a label
+VYZ4IWWS,trawling,catch_transshipment,label-file neighbour VNDBDFRW is an unpaired catch_transshipment; pair partners share a label
+V72PMEYX,trawling,catch_transshipment,label-file neighbour VFWWXVWI is an unpaired catch_transshipment; pair partners share a label
+VQ7DN7GY,trawling,catch_transshipment,label-file neighbour VYBJRFMC is an unpaired catch_transshipment; pair partners share a label
+V46DRD7T,trawling,catch_transshipment,label-file neighbour V4ZGGZMI is an unpaired catch_transshipment; pair partners share a label
+VWRDRIUP,tanker_transit,identity_swap,label-file neighbour VCYG5MSY is an unpaired identity_swap; pair partners share a label
+VMNYWEYV,at_anchor,fuel_transfer,label-file neighbour VMD53XXL is an unpaired fuel_transfer; pair partners share a label
+VHXAR6PK,drifting_breakdown,rescue_assist,label-file neighbour VYUYLSZO is an unpaired rescue_assist; pair partners share a label
+VJ4VKVJ7,trawling,catch_transshipment,label-file neighbour VBLZXKPR is an unpaired catch_transshipment; pair partners share a label
+VEGMSZPO,trawling,catch_transshipment,label-file neighbour VNPSVECK is an unpaired catch_transshipment; pair partners share a label
+VQ2D66RJ,rendezvous_wait,fuel_transfer,label-file neighbour VGXJWE4Q is an unpaired fuel_transfer; pair partners share a label
+VSPXA7XL,trawling,catch_transshipment,label-file neighbour VZOY4BBO is an unpaired catch_transshipment; pair partners share a label
+VD7ZEDJV,rendezvous_wait,fuel_transfer,label-file neighbour VC473ZKJ is an unpaired fuel_transfer; pair partners share a label
+VVEVYJQG,drifting_breakdown,rescue_assist,label-file neighbour VX5YITOS is an unpaired rescue_assist; pair partners share a label
+VDOH7LUM,drifting_breakdown,rescue_assist,label-file neighbour VRIMLYM2 is an unpaired rescue_assist; pair partners share a label
+VJ5XBHVT,trawling,catch_transshipment,label-file neighbour VCMQV3HL is an unpaired catch_transshipment; pair partners share a label
+VIMVZ5V4,rendezvous_wait,fuel_transfer,label-file neighbour VEVZUGJ5 is an unpaired fuel_transfer; pair partners share a label
+V7QU3UYN,rendezvous_wait,fuel_transfer,label-file neighbour VBCYA7JX is an unpaired fuel_transfer; pair partners share a label
+VVTNGCSL,rendezvous_wait,fuel_transfer,label-file neighbour V5ZHC3YJ is an unpaired fuel_transfer; pair partners share a label
+VRRLE4A4,rendezvous_wait,fuel_transfer,label-file neighbour VK6ZM5Z4 is an unpaired fuel_transfer; pair partners share a label
+VE6BSFH5,going_dark,catch_transshipment,label-file neighbour VPVBEXAR is an unpaired catch_transshipment; pair partners share a label
+VRS2ZKNP,at_anchor,fuel_transfer,label-file neighbour VMEEOL2T is an unpaired fuel_transfer; pair partners share a label
+VEN6RVGR,trawling,catch_transshipment,label-file neighbour VOSAIPNA is an unpaired catch_transshipment; pair partners share a label
+VTJJ74F5,trawling,catch_transshipment,label-file neighbour VEBYNJC7 is an unpaired catch_transshipment; pair partners share a label
+VITXVE53,rendezvous_wait,fuel_transfer,label-file neighbour VNCVO56C is an unpaired fuel_transfer; pair partners share a label
+VAHIXXE3,rendezvous_wait,fuel_transfer,label-file neighbour V7YHC37I is an unpaired fuel_transfer; pair partners share a label
+VXFCCKVY,drifting_breakdown,fuel_transfer,label-file neighbour VYE63NOB is an unpaired fuel_transfer; pair partners share a label
+VJK6S4QT,drifting_breakdown,fuel_transfer,label-file neighbour VODUIZRP is an unpaired fuel_transfer; pair partners share a label
+V23NXGQ6,drifting_breakdown,rescue_assist,label-file neighbour VKJVLLRN is an unpaired rescue_assist; pair partners share a label
+V45RXROM,trawling,catch_transshipment,label-file neighbour VA2GWZJB is an unpaired catch_transshipment; pair partners share a label
+V4KGQRZK,drifting_breakdown,fuel_transfer,label-file neighbour V63A6BOW is an unpaired fuel_transfer; pair partners share a label
+VGUY2CXY,trawling,catch_transshipment,label-file neighbour VNQRBKBE is an unpaired catch_transshipment; pair partners share a label
+VG7JTFHE,trawling,catch_transshipment,label-file neighbour VQ72HK4P is an unpaired catch_transshipment; pair partners share a label
+VZEFFS7S,cargo_transit,identity_swap,label-file neighbour VX7XKI2H is an unpaired identity_swap; pair partners share a label
+VAPENXIE,trawling,catch_transshipment,label-file neighbour VJJ3LJE6 is an unpaired catch_transshipment; pair partners share a label
+V4BGIDR6,drifting_breakdown,rescue_assist,label-file neighbour V62WJL3Y is an unpaired rescue_assist; pair partners share a label
+VLG4P32Z,trawling,catch_transshipment,label-file neighbour V4WAO2UC is an unpaired catch_transshipment; pair partners share a label
+VZGTMXNO,at_anchor,fuel_transfer,label-file neighbour V3AJGVBQ is an unpaired fuel_transfer; pair partners share a label
+V337T7OQ,tanker_transit,identity_swap,label-file neighbour V2OWKWI3 is an unpaired identity_swap; pair partners share a label
+VGX3PHXS,trawling,catch_transshipment,label-file neighbour VKKIN2YN is an unpaired catch_transshipment; pair partners share a label
+VPEE3N2C,rendezvous_wait,fuel_transfer,label-file neighbour VK4ZBIOP is an unpaired fuel_transfer; pair partners share a label
+VOUV23KK,tanker_transit,identity_swap,label-file neighbour VAOMYMNH is an unpaired identity_swap; pair partners share a label
+VXL73J47,rendezvous_wait,fuel_transfer,label-file neighbour VYHJ7ARD is an unpaired fuel_transfer; pair partners share a label
+VIL46U7B,tanker_transit,identity_swap,label-file neighbour VR4XW36H is an unpaired identity_swap; pair partners share a label
+VQZAH7CS,rendezvous_wait,fuel_transfer,label-file neighbour VPTCAWSR is an unpaired fuel_transfer; pair partners share a label
+VWWXM7U7,rendezvous_wait,fuel_transfer,label-file neighbour V7JEZVPL is an unpaired fuel_transfer; pair partners share a label
+VKQKRWGN,trawling,catch_transshipment,label-file neighbour V7WI7W6W is an unpaired catch_transshipment; pair partners share a label
+VBUQ7FHF,trawling,catch_transshipment,label-file neighbour VJIXZNWL is an unpaired catch_transshipment; pair partners share a label
+V73KOT7Z,trawling,catch_transshipment,label-file neighbour V7R3OYVB is an unpaired catch_transshipment; pair partners share a label
+VVWPMW57,trawling,catch_transshipment,label-file neighbour VRGQR3LD is an unpaired catch_transshipment; pair partners share a label
+VXYRBYID,drifting_breakdown,rescue_assist,label-file neighbour VHB63KUY is an unpaired rescue_assist; pair partners share a label
+VDD5VZ34,rendezvous_wait,fuel_transfer,label-file neighbour VVQ5E7ZJ is an unpaired fuel_transfer; pair partners share a label
+VZ6SYH3A,rendezvous_wait,fuel_transfer,label-file neighbour VQYW2QYW is an unpaired fuel_transfer; pair partners share a label
+VO3MLGZX,trawling,catch_transshipment,label-file neighbour V56TZJCN is an unpaired catch_transshipment; pair partners share a label
+VNBGRGP4,rendezvous_wait,fuel_transfer,label-file neighbour VJHHSJ64 is an unpaired fuel_transfer; pair partners share a label
+VI52FDXV,drifting_breakdown,rescue_assist,label-file neighbour V4D23JLA is an unpaired rescue_assist; pair partners share a label
+VJB2H6DO,trawling,catch_transshipment,label-file neighbour VFFCKCNY is an unpaired catch_transshipment; pair partners share a label
+VVFYLNNZ,rendezvous_wait,fuel_transfer,label-file neighbour VNPROPIK is an unpaired fuel_transfer; pair partners share a label
+VAHKAMQX,trawling,catch_transshipment,label-file neighbour VFFKLYZ3 is an unpaired catch_transshipment; pair partners share a label
+VV2NWVSR,trawling,catch_transshipment,label-file neighbour VBBQ7AIF is an unpaired catch_transshipment; pair partners share a label
+VDSP7CCX,going_dark,catch_transshipment,label-file neighbour VCPRM4WB is an unpaired catch_transshipment; pair partners share a label
+VJDFEMNA,rendezvous_wait,fuel_transfer,label-file neighbour VPUL64AY is an unpaired fuel_transfer; pair partners share a label
+VDIS4YAZ,trawling,catch_transshipment,label-file neighbour VRYEV7IP is an unpaired catch_transshipment; pair partners share a label
+VHQJKMOR,rendezvous_wait,fuel_transfer,label-file neighbour VIORJWHJ is an unpaired fuel_transfer; pair partners share a label
+VNVST35H,rendezvous_wait,fuel_transfer,label-file neighbour VVW73NPQ is an unpaired fuel_transfer; pair partners share a label
+VGOJWG7Z,cargo_transit,identity_swap,label-file neighbour VSTDTQBJ is an unpaired identity_swap; pair partners share a label
+V4RMNKN6,tanker_transit,identity_swap,label-file neighbour VEHJDIDX is an unpaired identity_swap; pair partners share a label
+VBH5EZMF,drifting_breakdown,rescue_assist,label-file neighbour VMWF3J5G is an unpaired rescue_assist; pair partners share a label
+VWHCNBLF,rendezvous_wait,fuel_transfer,label-file neighbour VARBI3HD is an unpaired fuel_transfer; pair partners share a label
+VF6ZLTKX,drifting_breakdown,fuel_transfer,label-file neighbour V6GVWI46 is an unpaired fuel_transfer; pair partners share a label
+VTZHG524,rendezvous_wait,fuel_transfer,label-file neighbour VAUI3JNF is an unpaired fuel_transfer; pair partners share a label
+VGJGXAUI,drifting_breakdown,fuel_transfer,label-file neighbour VWKMGJ66 is an unpaired fuel_transfer; pair partners share a label
+VNYVVDNK,rendezvous_wait,fuel_transfer,label-file neighbour VZQ5AI6U is an unpaired fuel_transfer; pair partners share a label
+VIZOEM7B,drifting_breakdown,fuel_transfer,label-file neighbour VLCF6G3S is an unpaired fuel_transfer; pair partners share a label
+VAR37HEG,tanker_transit,identity_swap,label-file neighbour VSTU5PS7 is an unpaired identity_swap; pair partners share a label
+VCC6AT4K,tanker_transit,identity_swap,label-file neighbour VHK32JLC is an unpaired identity_swap; pair partners share a label
+VHJYHECI,rendezvous_wait,fuel_transfer,label-file neighbour VQGYH3OJ is an unpaired fuel_transfer; pair partners share a label
+VLURY2X6,tanker_transit,identity_swap,label-file neighbour VMFOV2JK is an unpaired identity_swap; pair partners share a label
+VOEO54JU,trawling,catch_transshipment,label-file neighbour VAXD26EQ is an unpaired catch_transshipment; pair partners share a label
+VHIVTW7Z,trawling,catch_transshipment,label-file neighbour VE3SVACX is an unpaired catch_transshipment; pair partners share a label

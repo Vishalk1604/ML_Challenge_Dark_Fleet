@@ -1,0 +1,4 @@
+# Sequence network (src/seqnn.py). Tested on an RTX 5060 Laptop GPU (8 GB), CUDA 12.8.
+# Install torch from the CUDA index, e.g.:  pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+-r requirements.txt
+torch==2.11.0

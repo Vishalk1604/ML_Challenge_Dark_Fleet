@@ -1,0 +1,7 @@
+# keep uploaded files byte-for-byte, and shell scripts runnable on every system
+*.sh text eol=lf
+*.csv -text
+*.npy binary
+*.npz binary
+*.parquet binary
+*.png binary

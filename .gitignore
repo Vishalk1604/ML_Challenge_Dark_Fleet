@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Competition data (download it into data/; see data/README.md)
+data/*
+!data/README.md
+
+# Intermediate artifacts: rebuilt by the pipeline. Kept: what final.py needs to rebuild every submission
+# without retraining (model out-of-fold/test probabilities, labels, family assignments, ship ids, training logs).
+artifacts/*
+!artifacts/README.md
+!artifacts/X_train.parquet
+!artifacts/X_test.parquet
+!artifacts/y_train.npy
+!artifacts/families_v3.parquet
+!artifacts/families_v1.parquet
+!artifacts/families_v2.parquet
+!artifacts/oof_*.npy
+!artifacts/ptest_*.npy
+!artifacts/logs/
+!artifacts/seq/
+artifacts/seq/*
+!artifacts/seq/test_ids.npy
+# v5: the small inputs versions/v5_fleet_decisions/final.py needs
+!artifacts/v5/
+artifacts/v5/*
+!artifacts/v5/decision_features.parquet
+!artifacts/v5/*_expert_scores.npz
+!artifacts/v5/*_decisions.parquet
+!artifacts/v5/test_graph_evidence.parquet
+!artifacts/v5/hybrid.csv
+
+# Original v5 working folder (its code and outputs are in versions/ and runs/)
+archive/v5_workspace/
+
+# Archive: keep code, notes and small outputs; drop caches and large intermediates
+archive/v0_baseline_workspace/cache/
+archive/v0_baseline_workspace/.venv/
+archive/v0_baseline_workspace/runs/
+archive/**/*.parquet
+archive/early_experiments/artifacts/
+archive/**/*.npy
+
+# Baseline code version: its caches and experiment outputs are rebuilt when run
+versions/v0_baseline/cache/
+versions/v0_baseline/runs/
+versions/v0_baseline/outputs/
+
+# Files written by verify_runs.py when a rebuild differs
+*.rebuilt

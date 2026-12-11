@@ -1,0 +1,14 @@
+{
+  "selected": "hybrid",
+  "rows": 15000,
+  "distinct_ids": 15000,
+  "classes_used": 18,
+  "changes_from_v4": 294,
+  "submission_sha256": "aa985f6b1c3617416732ae3ba365278df3be1ca21dccdcc87674202cbf3a60be",
+  "v4_file_sha256": "c9f2e57500a5d994082c66e65c640fa724b9ff07cdf3b1c730c6088379919d22",
+  "v4_predictions_reproduced": true,
+  "sample_order_verified": true,
+  "review_union": 907,
+  "agreeing_alternatives": 160,
+  "paired_model_flags": 148
+}
