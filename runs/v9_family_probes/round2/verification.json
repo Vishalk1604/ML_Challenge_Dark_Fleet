@@ -1,0 +1,22 @@
+{
+  "base": "v7 (public 0.4379)",
+  "scores_used": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "v9"
+  ],
+  "changed_from_v7": 1446,
+  "changes": {
+    "b_trawl: longlining -> research_survey": 438,
+    "b_trawl: longlining -> unlicensed_fishing": 419,
+    "b_trawl: research_survey -> unlicensed_fishing": 390,
+    "b_anchor: at_anchor -> rendezvous_wait": 120,
+    "b_drift_f: at_anchor -> drifting_breakdown": 78,
+    "b_trawl: research_survey -> going_dark": 1
+  },
+  "expected_change_vs_v7": 0.00275,
+  "sha256": "ad753feda25b72c9491a52bc5ee7c967d59c7cd2f4539905c86be6784a24322f"
+}

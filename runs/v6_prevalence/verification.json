@@ -1,0 +1,20 @@
+{
+  "reference": "v5_fleet_decisions",
+  "v5_public_macro_f1": 0.4361,
+  "v6_public_macro_f1": null,
+  "rows": 15000,
+  "unique_ids": 15000,
+  "observed_labels": 18,
+  "sha256": "7cfdb37db5a6fd6b4b40f15aa22a06ae61713251363e79eed359f457ed024b07",
+  "v5_sha256": "aa985f6b1c3617416732ae3ba365278df3be1ca21dccdcc87674202cbf3a60be",
+  "changed_from_v5": 202,
+  "changes_by_reason": {
+    "rank swap": 186,
+    "distress speed": 15,
+    "permit dates": 1
+  },
+  "distress_test_percentiles": [
+    0.28307692307692306,
+    0.5753846153846154
+  ]
+}

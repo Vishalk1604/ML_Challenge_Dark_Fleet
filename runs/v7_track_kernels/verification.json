@@ -1,0 +1,22 @@
+{
+  "base": "v6_prevalence (public 0.4362)",
+  "rows": 15000,
+  "changed_from_v6": 861,
+  "changes": {
+    "longlining -> purse_seining": 345,
+    "research_survey -> longlining": 322,
+    "research_survey -> unlicensed_fishing": 81,
+    "drifting_breakdown -> at_anchor": 51,
+    "rendezvous_wait -> at_anchor": 30,
+    "cargo_transit -> tanker_transit": 16,
+    "longlining -> unlicensed_fishing": 7,
+    "research_survey -> going_dark": 3,
+    "fuel_transfer -> sanctions_tanker": 1,
+    "at_anchor -> rendezvous_wait": 1,
+    "unlicensed_fishing -> purse_seining": 1,
+    "fuel_transfer -> going_dark": 1,
+    "drifting_breakdown -> research_survey": 1,
+    "longlining -> catch_transshipment": 1
+  },
+  "sha256": "f994b1f89485874782ac469305d927318107ed8006df17ce26bfff48fe291109"
+}

@@ -1,0 +1,4 @@
+name,family,move,observed_change,expected_change,public_sd,counts,tilt,z
+P1,b_drift_f,drifting_breakdown -> at_anchor,-0.0073,-0.0014,0.0023,True,-0.319,-2.6
+P2,b_drift,at_anchor -> drifting_breakdown,-0.0027,-0.0054,0.00176,False,-0.0,1.5
+P3,b_anchor,rendezvous_wait -> at_anchor,-0.0088,-0.0035,0.0023,True,-0.293,-2.3

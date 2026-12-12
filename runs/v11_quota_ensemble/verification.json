@@ -1,0 +1,89 @@
+{
+  "kept_change_types": [],
+  "changes_vs_v9": 0,
+  "rescue_assist_unchanged": true,
+  "training_gain_in_sample": {
+    "time": {
+      "changes": 0,
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "latitude": {
+      "changes": 0,
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "half_split_check": {
+    "time": {
+      "changes": 2,
+      "held_out_gain": [
+        -3e-05,
+        -3e-05,
+        -3e-05,
+        -3e-05
+      ]
+    },
+    "latitude": {
+      "changes": 2,
+      "held_out_gain": [
+        -0.0,
+        -1e-05,
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  "bay_expected_gain_vs_v9": {
+    "class18": 0.0,
+    "v9tilt": 0.0,
+    "v4_mean": 0.0,
+    "balanced_mean": 0.0,
+    "v8_heavy_mean": 0.0
+  },
+  "public_noise_vs_v9": 0.0,
+  "rows": 15000,
+  "unique_ids": true,
+  "labels": 18,
+  "sha256": "20d8d8aa29a2f5dbaac8e85070076626d263ec7d25cddd57b0eb1cc72a6af08a",
+  "optional_hull_test": {
+    "changes_vs_v9": 33,
+    "training_gain": {
+      "time": {
+        "changes": 51,
+        "gain": [
+          0.00018,
+          0.0002,
+          0.00019,
+          0.00018
+        ]
+      },
+      "latitude": {
+        "changes": 57,
+        "gain": [
+          0.00025,
+          0.00026,
+          0.00025,
+          0.00025
+        ]
+      }
+    },
+    "bay_expected_gain_vs_v9": {
+      "class18": -6e-05,
+      "v9tilt": -5e-05,
+      "v4_mean": -0.0001,
+      "balanced_mean": -9e-05,
+      "v8_heavy_mean": -9e-05
+    },
+    "public_noise_vs_v9": 0.00028,
+    "sha256": "e9de374660fefa8774f100aaff3a743c4c696c3eacd044b6267df2106fc76ab2"
+  }
+}

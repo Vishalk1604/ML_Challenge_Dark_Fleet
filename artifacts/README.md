@@ -16,3 +16,5 @@ Models: `lgb2`, `lgb3` (LightGBM), `et1` (ExtraTrees), `nn1`, `nn2` (sequence ne
 Everything else here (`F_*`, `hp_*`, `jumps_*`, `S_*`, `seq/*_x.npy`, ...) is rebuilt by `versions/v4_ensemble/run_all.sh`.
 
 `v5/` holds the small inputs of `versions/v5_fleet_decisions/final.py` (per-split decisions, v4 probabilities and weights, encounter evidence, a few ship features). `run_pipeline.py` writes it.
+
+`v6/swap_inference.parquet` contains test scores for pairs of candidate labels. `v6/swap_gate.csv` lists the motion families selected on both source splits. V6 reads these two files to reproduce its pairwise exchanges. [V6 pipeline](../versions/v6_prevalence/README.md)

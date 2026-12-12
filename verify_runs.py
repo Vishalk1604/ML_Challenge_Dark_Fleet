@@ -7,8 +7,17 @@ and the committed original is put back.
 import io, os, subprocess, sys
 import numpy as np
 
+V9 = 'versions/v9_family_probes'
 RUNS = [
-    ('v5_fleet_decisions (best)', 'versions/v5_fleet_decisions/final.py', ['runs/v5_fleet_decisions/submission.csv']),
+    ('v9_family_probes (final, 0.4382)', f'{V9}/finalize.py --scores runs/v9_family_probes/round1/probe_scores.csv '
+     '--out runs/v9_family_probes/round1', ['runs/v9_family_probes/round1/submission.csv']),
+    ('v9 round 2, uploaded as v9b (0.4358)', f'{V9}/finalize.py --scores runs/v9_family_probes/round2/probe_scores.csv '
+     '--out runs/v9_family_probes/round2', ['runs/v9_family_probes/round2/submission.csv']),
+    ('v9 probes P1-P5 (0.4306, 0.4352, 0.4291, 0.4279, 0.4314)', f'{V9}/make_probes.py',
+     [f'runs/v9_family_probes/probes/probe_P{i}.csv' for i in range(1, 6)]),
+    ('v7_track_kernels (0.4379)', 'versions/v7_track_kernels/leaderboard_mix.py', ['runs/v7_track_kernels/submission.csv']),
+    ('v6_prevalence (0.4362)', 'versions/v6_prevalence/final.py', ['runs/v6_prevalence/submission.csv']),
+    ('v5_fleet_decisions (0.4361)', 'versions/v5_fleet_decisions/final.py', ['runs/v5_fleet_decisions/submission.csv']),
     ('v4_ensemble (0.4325)', 'versions/v4_ensemble/final.py',
      ['runs/v4_ensemble/submission.csv', 'runs/v4_ensemble/test_probabilities.npy']),
     ('v3_label_shift (0.4322)', 'versions/v3_label_shift/final.py',

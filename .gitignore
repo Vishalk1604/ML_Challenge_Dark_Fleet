@@ -33,6 +33,12 @@ artifacts/v5/*
 !artifacts/v5/test_graph_evidence.parquet
 !artifacts/v5/hybrid.csv
 
+# v6 replays learned pairwise scores on the scored v5 submission.
+!artifacts/v6/
+artifacts/v6/*
+!artifacts/v6/swap_inference.parquet
+!artifacts/v6/swap_gate.csv
+
 # Original v5 working folder (its code and outputs are in versions/ and runs/)
 archive/v5_workspace/
 
@@ -54,3 +60,8 @@ versions/v0_baseline/outputs/
 
 # Work folder of reproduce_all.py
 full_rebuild/
+
+# CatBoost writes its training log here
+catboost_info/
+
+# v7, v8 and v11 caches are rebuilt by their scripts (v8 needs a GPU); v11 also reads the v8 outputs

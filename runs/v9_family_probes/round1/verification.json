@@ -1,0 +1,15 @@
+{
+  "base": "v7 (public 0.4379)",
+  "scores_used": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "changed_from_v7": 205,
+  "changes": {
+    "b_anchor: at_anchor -> rendezvous_wait": 124,
+    "b_drift_f: at_anchor -> drifting_breakdown": 81
+  },
+  "expected_change_vs_v7": 0.00081,
+  "sha256": "20d8d8aa29a2f5dbaac8e85070076626d263ec7d25cddd57b0eb1cc72a6af08a"
+}

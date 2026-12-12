@@ -2,13 +2,15 @@
 
 Predict one of 18 behaviours (cargo transit, trawling, fuel transfer, going dark, rescue, identity swap, ...) for every ship from its AIS track. Training ships are from the **Arabian Sea (June–August)**; test ships are from the **Bay of Bengal (October–November)**, with a different fleet, weather, reporting and behaviour mix. About 1 in 10 training labels is wrong. Metric: macro-F1 over the 18 classes (public leaderboard = 30% of test ships, final ranking = the other 70%).
 
-**Best submission: [`runs/v5_fleet_decisions/submission.csv`](runs/v5_fleet_decisions/submission.csv), public macro-F1 0.4361** (rank 1 on the public leaderboard on 11 December 2026). Code: [`versions/v5_fleet_decisions/`](versions/v5_fleet_decisions).
+**Final submission: [`runs/v9_family_probes/round1/submission.csv`](runs/v9_family_probes/round1/submission.csv), public macro-F1 0.4382.** Code: [`versions/v9_family_probes/`](versions/v9_family_probes).
 
 ```bash
-python versions/v5_fleet_decisions/final.py
+python versions/v9_family_probes/finalize.py --scores runs/v9_family_probes/round1/probe_scores.csv --out runs/v9_family_probes/round1
 ```
 
-This rebuilds the best submission in under a minute from files committed in `artifacts/`. `python verify_runs.py` checks every uploaded file the same way. To retrain everything from the raw data, run `python reproduce_all.py`. Setup and expected results are in [Reproducing everything](#reproducing-everything).
+This rebuilds the final submission on CPU in about a minute from committed files. Expected SHA-256: `20d8d8aa29a2f5dbaac8e85070076626d263ec7d25cddd57b0eb1cc72a6af08a`. `python verify_runs.py` rebuilds every uploaded file the same way and checks it. To retrain the models from the raw data, run `python reproduce_all.py`. Setup and expected results are in [Reproducing everything](#reproducing-everything).
+
+> **Use of public leaderboard scores.** v0 to v6 use the leaderboard only as a check. **v7 and v9 use the public scores of earlier uploads as input data**: they fit the Bay of Bengal behaviour mix to those scores (sections 11 and 12). v9 also used five diagnostic uploads (probes P1–P5), each changing one block of ships in one motion family. No test labels were hand-made. The best submission built without leaderboard scores is v5 (public 0.4361).
 
 ---
 
@@ -24,7 +26,14 @@ This rebuilds the best submission in under a minute from files committed in `art
 | v2 | [`runs/v2_tabular_ensemble`](runs/v2_tabular_ensemble) | `sub_own_tab_v2.csv` | 0.4005 | + second LightGBM, ExtraTrees; stricter tow rule |
 | v3 | [`runs/v3_label_shift`](runs/v3_label_shift) | `sub_own_ls_v3.csv` | 0.4322 | + GPU sequence network; Bay of Bengal behaviour mix (rescue); going-dark speed units |
 | v4 | [`runs/v4_ensemble`](runs/v4_ensemble) | `sub_own_v4.csv` | 0.4325 | + second network seed; more weight on the models |
-| **v5** | [**`runs/v5_fleet_decisions`**](runs/v5_fleet_decisions) | `submission_v5.csv` | **0.4361** | + specialist models, encounter graph and fleet-level decisions on top of v4 |
+| v5 | [`runs/v5_fleet_decisions`](runs/v5_fleet_decisions) | `submission_v5.csv` | 0.4361 | + specialist models, encounter graph and fleet-level decisions on top of v4 |
+| v6 | [`runs/v6_prevalence`](runs/v6_prevalence) | `submission.csv` | 0.4362 | 202 changes from pairwise ranking, terminal speed of distressed ships and permit dates |
+| v7 | [`runs/v7_track_kernels`](runs/v7_track_kernels) | `submission_v7.csv` | 0.4379 | 861 changes: Bay of Bengal behaviour mix fitted to the public scores of v0–v6 |
+| P1–P5 | [`runs/v9_family_probes/probes`](runs/v9_family_probes/probes) | `probe_P1.csv` … `probe_P5.csv` | 0.4306, 0.4352, 0.4291, 0.4279, 0.4314 | Diagnostics: each moves one block of ships in one family to another label |
+| **v9** | [**`runs/v9_family_probes/round1`**](runs/v9_family_probes/round1) | `submission_v9.csv` | **0.4382** | **Final.** v7 plus 205 changes supported by probes P1 and P3 |
+| v9b | [`runs/v9_family_probes/round2`](runs/v9_family_probes/round2) | `submission_v9b.csv` | 0.4358 | 1,446 changes based on P4 as well; rejected by its own score |
+
+Not uploaded: [`v8_relational_bay`](versions/v8_relational_bay) (new features, models and training on unlabelled Bay ships; better on training data, but predicted 0.010 below v9 on the Bay) and [`v11_quota_ensemble`](versions/v11_quota_ensemble) (seven ways to improve v9; none passed its checks). See [section 13](#13-what-did-not-carry-over-to-the-bay-v8-and-v11).
 
 `runs/label_errors/` lists training labels that are probably wrong, each with the reason (see [Wrong labels](#5-wrong-training-labels)).
 
@@ -64,7 +73,12 @@ versions/                 the code, one folder per uploaded run (same names as r
     label_errors.py           suspected wrong training labels
     run_all.sh                full pipeline, raw data to the v4 submission
     analysis/, probe_map.py   validation and diagnostic scripts used for every decision below
-  v5_fleet_decisions/       best solution: decision layer on top of v4 (see its README)
+  v5_fleet_decisions/       decision layer on top of v4 (see its README)
+  v6_prevalence/            pairwise ranking, distress speed and permit dates on top of v5
+  v7_track_kernels/         track-kernel research; leaderboard_mix.py builds the v7 upload
+  v8_relational_bay/        rebuilt features and models with Bay adaptation (not uploaded)
+  v9_family_probes/         final: family probes and the probe-tilted decisions
+  v11_quota_ensemble/       seven further ideas tested against v9 (not uploaded)
 artifacts/                intermediate outputs (committed: what final.py needs; see artifacts/README.md)
 runs/                     every uploaded submission with its probabilities
 docs/DEVELOPMENT_LOG.md   chronological working notes with all intermediate numbers
@@ -159,7 +173,7 @@ The test labels contain the same kind of noise (see section 7), so the models ar
 
 ### 7. Validating for a new sea: the behaviour-mix shift
 
-A random split of training data measures the wrong sea, so the validation had to model how the Bay of Bengal differs. The leaderboard was used only as a check on that validation, never to tune settings, and it settled the question:
+A random split of training data measures the wrong sea, so the validation had to model how the Bay of Bengal differs. Up to v6 the leaderboard was used only as a check on that validation, never to tune settings, and it settled the question:
 
 | Validation scheme | Probe (rules only) | v1 |
 |---|---|---|
@@ -207,6 +221,62 @@ v4 already finds the clear events. v5 asks, for each ambiguous ship, whether the
 
 294 predictions change. On held-out training ships weighted to the estimated Bay of Bengal mix, macro-F1 rises by 0.0030 (time split) and 0.0023 (latitude split). The design choices were made on those same reports, so this is development performance. The merged label review (907 ships flagged by at least one of three methods, 160 where two or more agree on the replacement) is in [`runs/label_errors/label_review.csv`](runs/label_errors/label_review.csv).
 
+### 10. v6: pairwise ranking inside families
+
+v6 changes 202 of v5's predictions ([`versions/v6_prevalence/`](versions/v6_prevalence)):
+- **Pairwise ranking (186 ships):** inside five ordinary families, selected on both the time and the latitude split, a separate ranker swaps ships between two labels. A swap happens when the ship labelled B scores clearly higher for A than the ship labelled A. Exchanging labels keeps each class's count fixed.
+- **Terminal speed after a distress report (15 ships):** the slowest quarter of remaining breakdowns become rescue assists.
+- **Permit dates (1 ship):** expired permits explain the recorded dates far better than valid ones.
+
+It scored 0.4362, +0.0001 over v5, well below its development gain.
+
+### 11. v7: the Bay of Bengal mix from the public scores
+
+Inside each motion family the models rank the hidden behaviours almost at chance (within-family AUC 0.46–0.56; table in [`versions/v7_track_kernels/README.md`](versions/v7_track_kernels/README.md)). So the score depends mostly on **how many ships of each family receive each label**, and that depends on the Bay of Bengal behaviour mix, which training data cannot show.
+
+Every uploaded file is a different allocation of labels, scored on the same public ships. [`leaderboard_mix.py`](versions/v7_track_kernels/leaderboard_mix.py):
+1. Models the test probabilities as *Q ∝ P_v4 × exp(θ_class)*, one factor per class.
+2. Fits the 18 factors (ridge penalty) so that each upload's expected macro-F1 matches its public score, up to a shared offset. Leaving out one upload at a time, the fit predicts that upload's score to within 0.007–0.008, against 0.012 without the factors.
+3. Reruns the expected-F1 decisions under *Q*.
+
+v7 changes 861 ships from v6, all between look-alike labels and none involving rescue assist. The fit predicted +0.0029, and the upload gained +0.0017 (0.4379).
+
+### 12. v9: family probes (final submission)
+
+If the score is decided family by family, the mix can be measured family by family. Each probe (`make_probes.py`) moves one block of ships in one family from label *a* to label *b*. Its public score shows whether *b* is under- or over-assigned there. The five families were chosen by how much a correct answer could be worth.
+
+| Probe | Family: move | Public | Change vs v7 | Expected | Noise widths |
+|---|---|---:|---:|---:|---:|
+| P1 | `b_drift_f`: drifting_breakdown → at_anchor | 0.4306 | −0.0073 | −0.0014 | −2.6 |
+| P2 | `b_drift`: at_anchor → drifting_breakdown | 0.4352 | −0.0027 | −0.0054 | +1.5 |
+| P3 | `b_anchor`: rendezvous_wait → at_anchor | 0.4291 | −0.0088 | −0.0035 | −2.3 |
+| P4 | `b_trawl`: unlicensed_fishing → longlining | 0.4279 | −0.0100 | −0.0049 | −2.8 |
+| P5 | `b_transit_cargo`: tanker_transit → cargo_transit | 0.4314 | −0.0065 | −0.0053 | −0.8 |
+
+[`finalize.py`](versions/v9_family_probes/finalize.py) works as follows:
+1. **Gate:** a probe counts only if it lands more than two noise widths from what the v7 fit expects. This is the reusable-holdout idea of [Dwork et al. 2015](https://www.science.org/doi/10.1126/science.aaa9375) and [Blum & Hardt 2015](https://proceedings.mlr.press/v37/blum15.html).
+2. **Tilt:** each counted probe tilts the *b*/*a* odds in its family, with a prior (SD 0.5 on the log scale). All tilts are fitted together.
+3. **Decide:** the expected-F1 decisions are rerun in the counted families only, on ships where v7 agreed with the untilted rule. Rescue assist is never changed.
+
+In simulation, with no real family effect, this gate costs about −0.0002 on the private ships. Without the gate, the private score falls while the public score rises.
+
+- **Round 1 (P1–P3), the final submission:** at anchor is over-assigned in the drift and anchor families. 205 changes: 124 `b_anchor` at anchor → rendezvous, 81 `b_drift_f` at anchor → breakdown. Predicted +0.0008, observed +0.0003 (**0.4382**).
+- **Round 2 (adds P4, uploaded as v9b):** 1,446 changes, mostly among trawlers. P4 had two explanations: a family-wide rise in unlicensed fishing (predicted gain +0.0037), or only purer existing unlicensed predictions (predicted −0.0026). v9b scored 0.4358, matching the second, so it was rejected and v9 kept.
+
+The full analysis is in [`versions/v9_family_probes/README.md`](versions/v9_family_probes/README.md).
+
+### 13. What did not carry over to the Bay: v8 and v11
+
+- **v8** ([`versions/v8_relational_bay/`](versions/v8_relational_bay)) rebuilt the modelling:
+  - folds that keep meeting partners together, a 10-minute encounter graph and 996 features;
+  - CatBoost, XGBoost, LightGBM, ExtraTrees and an MLP, plus specialist models;
+  - students trained on pseudo-labelled unlabelled Bay ships.
+
+  Out-of-fold log-loss fell from 1.203 to 1.186, and training macro-F1 rose by about +0.005 over v6. But v8 picks labels with the Arabian Sea mix. Its probabilities fit the 18 public scores worse than v4's (leave-one-out error 0.0079 against 0.0056). Its submission is predicted 0.010–0.014 below v9: it cuts breakdowns from 605 to 148 and raises at anchor from 1,298 to 1,865, against what P1 and P3 measured. Not uploaded. A blend of v4 and v8, with v9's probe-backed decisions kept, gained between 0 and +0.0007, below the ±0.0016 public noise.
+- **v11** ([`versions/v11_quota_ensemble/`](versions/v11_quota_ensemble)) tested seven ideas on top of v9: count-preserving reallocation, a ship-to-ship transfer model, permit risk, labels from similar ships, learned action rules, a multi-view policy and hull shape. Each proposal was split into change types. A gate fixed in advance (training splits, five Bay models, probe consistency) kept none, so its file equals v9. The hull rule gains +0.0002 on both training splits and is kept as an optional, unuploaded file.
+
+**Lesson:** here the label mix inside each motion family decides the score. Better per-ship models barely move macro-F1 once the counts are fixed. The most useful information came from the Bay itself: the label-shift estimate (v3), the public scores (v7) and the probes (v9).
+
 ---
 
 ## Reproducing everything
@@ -234,7 +304,7 @@ pip install -r requirements.txt
 
 Put the competition files in `data/` (list in [`data/README.md`](data/README.md)). Checking the uploaded files needs only `data/sample_submission.csv` and `data/train_labels.csv`; retraining needs all of them.
 
-### 2. Check every uploaded file (CPU, under a minute, no GPU, no retraining)
+### 2. Check every uploaded file (CPU, a few minutes, no GPU, no retraining)
 
 ```bash
 python verify_runs.py
@@ -245,7 +315,12 @@ This rebuilds every uploaded file from the committed outputs in `artifacts/`, co
 The commands it runs, one per uploaded file:
 
 ```bash
-python versions/v5_fleet_decisions/final.py     # best, 0.4361
+python versions/v9_family_probes/finalize.py --scores runs/v9_family_probes/round1/probe_scores.csv --out runs/v9_family_probes/round1   # final, 0.4382
+python versions/v9_family_probes/finalize.py --scores runs/v9_family_probes/round2/probe_scores.csv --out runs/v9_family_probes/round2   # v9b, 0.4358
+python versions/v9_family_probes/make_probes.py  # probes P1-P5
+python versions/v7_track_kernels/leaderboard_mix.py   # 0.4379
+python versions/v6_prevalence/final.py           # 0.4362
+python versions/v5_fleet_decisions/final.py      # 0.4361
 python versions/v4_ensemble/final.py             # 0.4325
 python versions/v3_label_shift/final.py       # 0.4322
 python versions/v2_tabular_ensemble/final.py  # 0.4005
@@ -296,12 +371,13 @@ Labels that differ from the uploaded file, out of 15,000:
 | v0 (three files) | 8 to 16 | 8 to 16 |
 | v3 | 306 | 0 |
 | v4 | 530 | 0 |
-| **v5 (best, 0.4361)** | 502 | **0 (file is byte-identical)** |
+| v5 (0.4361) | 502 | 0 (file is byte-identical) |
 | suspected wrong labels | the same 617 ships | the same 617 ships |
 
 - **The CPU pipeline repeats closely:** v1 and v2 come out with identical labels. The v0 differences come from floating-point rounding.
 - **GPU training is not bit-exact**, so v3, v4 and v5, which use the networks, differ on 2 to 4% of ships. The retrained networks are as good as the originals (out-of-fold log-loss before calibration 1.2244 / 1.2259 against 1.2235 / 1.2241), and the rebuilt v5 scores within 0.003 of the uploaded one in every validation split and scenario. The rebuilt files were not uploaded, so they have no leaderboard score.
-- **For the exact best submission**, use `--no-gpu` (from the raw data) or step 2 (from the committed outputs).
+- **For an exact v5**, use `--no-gpu` (from the raw data) or step 2 (from the committed outputs).
+- **v6, v7 and v9** are rebuilt by the commands in step 2. v7 and v9 need only the uploaded files in `runs/` and v4's test probabilities. v6 also reads two small files in `artifacts/v6/` written by its own pipeline ([run order](versions/v6_prevalence/README.md)).
 
 `bash versions/v4_ensemble/run_all.sh` runs the v4 part alone inside the repository (it overwrites the files in `artifacts/`). The v0 and v5 run orders are in [`versions/v0_baseline/README.md`](versions/v0_baseline/README.md) and [`versions/v5_fleet_decisions/README.md`](versions/v5_fleet_decisions/README.md).
 

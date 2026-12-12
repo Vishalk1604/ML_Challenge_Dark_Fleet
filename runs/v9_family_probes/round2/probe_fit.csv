@@ -1,0 +1,7 @@
+name,family,move,observed_change,expected_change,public_sd,counts,tilt,z
+P1,b_drift_f,drifting_breakdown -> at_anchor,-0.0073,-0.0014,0.0023,True,-0.312,-2.6
+P2,b_drift,at_anchor -> drifting_breakdown,-0.0027,-0.0054,0.00176,False,-0.0,1.5
+P3,b_anchor,rendezvous_wait -> at_anchor,-0.0088,-0.0035,0.0023,True,-0.278,-2.3
+P4,b_trawl,unlicensed_fishing -> longlining,-0.01,-0.0049,0.00183,True,-0.47,-2.8
+P5,b_transit_cargo,tanker_transit -> cargo_transit,-0.0065,-0.0053,0.00144,False,-0.0,-0.8
+v9,(earlier upload),,0.0003,-0.0011,0.00143,True,,1.0

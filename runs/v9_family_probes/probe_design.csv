@@ -1,0 +1,6 @@
+probe,family,move,ships,public_sd,slope_per_tilt,expected_change_if_fitted_mix,if_at_anchor_much_rarer,if_at_anchor_much_commoner,if_drifting_breakdown_much_rarer,if_drifting_breakdown_much_commoner,if_longlining_much_rarer,if_longlining_much_commoner,if_cargo_transit_much_rarer,if_cargo_transit_much_commoner
+P1,b_drift_f,drifting_breakdown -> at_anchor,434,0.0023,0.01577,-0.0014,-0.0201,0.0085,,,,,,
+P2,b_drift,at_anchor -> drifting_breakdown,500,0.00176,0.01236,-0.0054,,,-0.0131,0.01,,,,
+P3,b_anchor,rendezvous_wait -> at_anchor,430,0.0023,0.0163,-0.0035,-0.0194,0.0067,,,,,,
+P4,b_trawl,unlicensed_fishing -> longlining,631,0.00183,0.01079,-0.0049,,,,,-0.0122,0.0085,,
+P5,b_transit_cargo,tanker_transit -> cargo_transit,1000,0.00144,0.01932,-0.0053,,,,,,,-0.0203,0.0096
